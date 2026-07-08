@@ -1,0 +1,16 @@
+*.bak*
+*.o
+*.elf
+*.bin
+*.kmodel
+*.png
+*.jpg
+*.csv
+*.txt
+!README.md
+build/
+out/
+k230_bin/
+tmp/
+*.pyc
+__pycache__/
